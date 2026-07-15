@@ -1,0 +1,15 @@
+{
+	"name": "adfazureprojectshrey",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "ae1fcfc9-3444-4347-87e9-ab0b3f594f41",
+		"tenantId": "d13198e6-a862-4293-9ca6-b4f83374fca8"
+	}
+}
