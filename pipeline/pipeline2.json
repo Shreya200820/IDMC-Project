@@ -25,7 +25,7 @@
 					"source": {
 						"type": "AzureSqlSource",
 						"sqlReaderQuery": {
-							"value": "select * from @{pipeline().parameters.schema}.@[pipeline().parameters.table}",
+							"value": "select * from @{pipeline().parameters.schema}.@{pipeline().parameters.table}",
 							"type": "Expression"
 						},
 						"queryTimeout": "02:00:00",
